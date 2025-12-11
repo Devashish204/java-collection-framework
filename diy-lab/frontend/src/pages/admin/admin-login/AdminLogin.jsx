@@ -5,7 +5,7 @@ import { useNavigate } from "react-router-dom";
 
 export default function AdminLogin() {
     const navigate = useNavigate();
-    const baseUrl = "https://13.60.24.78.nip.io";
+    const baseUrl = "https://13.60.198.252.nip.io";
 
 
     useEffect(() => {
@@ -19,7 +19,7 @@ export default function AdminLogin() {
     }, [navigate]);
 
     const googleLogin = () => {
-        window.location.href = "https://13.60.24.78.nip.io/oauth2/authorization/google";
+        window.location.href = "https://13.60.198.252.nip.io/oauth2/authorization/google";
 
     };
 

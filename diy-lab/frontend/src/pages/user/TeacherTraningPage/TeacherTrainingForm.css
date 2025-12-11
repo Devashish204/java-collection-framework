@@ -76,7 +76,6 @@ input, select {
     background: #005fcc;
 }
 
-/* Loader */
 .loader-overlay {
     position: absolute;
     inset: 0;
@@ -101,7 +100,6 @@ input, select {
     to { transform: rotate(360deg); }
 }
 
-/* Success Popup */
 .success-popup {
     background: white;
     padding: 30px;
@@ -133,5 +131,27 @@ input, select {
     border: none;
     border-radius: 8px;
     margin-top: 15px;
+    cursor: pointer;
+}
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 10px 20px;
+    margin-top: 10px;
+}
+
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
     cursor: pointer;
 }

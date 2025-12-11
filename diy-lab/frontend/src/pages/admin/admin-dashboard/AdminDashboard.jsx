@@ -62,7 +62,7 @@ export default function AdminDashboard() {
                     <ul>
                         <li><Link to="/admin/workshops">Workshops</Link></li>
                         <li><Link to="/admin/services">Services</Link></li>
-                        <li><Link to="/admin/programs">Teacher Training</Link></li>
+                        <li><Link to="/admin/teacher-training">Teacher Training</Link></li>
                         <li><Link to="/admin/school-visits">School Visits</Link></li>
                         <li><Link to="/admin/memberships">DIY-LAB Membership</Link></li>
                         <li><Link to="/admin/appointments">Appointments</Link></li>
